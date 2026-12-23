@@ -1,0 +1,11 @@
+name = "sexy-baccarat-proxy"
+main = "src/worker.js"
+compatibility_date = "2026-12-23"
+workers_dev = true
+
+[triggers]
+crons = ["* * * * *"]
+
+[[kv_namespaces]]
+binding = "ZEUSS_KV"
+id = "cfcc1efb1d0842f7b11dc515242f94fd"
